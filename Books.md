@@ -1,1 +1,1 @@
-![Dogman - book 1 - Dav Pilky $2](~/SELLMYSHIT/dogman.png)
+![Dogman - book 1 - Dav Pilky $2](/Users/TraceyHill/Desktop/for_sale/book_dogman.png)
